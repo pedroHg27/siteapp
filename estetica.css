@@ -1,138 +1,186 @@
-body {background: linear-gradient(200deg, black, grey);}
 
-nav a {
-    color: white;
-    margin: 0 13px;
-    text-decoration: none;
-}
-#titulo {
-    padding: 20px;
+* {
     margin: 0;
-    color: rgb(255, 255, 255);
-    font-size: 45px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(200deg, #000000, #555555);
+    color: white;
+    font-family: Arial, sans-serif;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
 }
 
 p {
     color: white;
     text-align: center;
-    font-size: 20px;
+    font-size: 18px;
+    line-height: 1.5;
 }
 
-
-
-.texto {
-    text-align: left;
+#titulo {
+    padding: 20px 10px;
+    text-align: center;
+    color: white;
+    font-size: clamp(30px, 5vw, 45px);
 }
 
 .categoria {
     display: flex;
-    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 4%;
+    flex-wrap: wrap;
 }
 
-.carros { 
-    width: 25%;
+.carros {
+    flex: 1 1 250px;
+    max-width: 350px;
+    min-width: 0;
     color: white;
+    text-align: center;
+}
+
+.carros h3 {
+    margin-bottom: 15px;
 }
 
 .carros img {
-    width: 95%;
-    height: 450px;
+    width: 100%;
+    height: 350px;
     object-fit: cover;
-    border-radius: 30px;
-}
-
-.carros h3 {text-align: center;}
-
-.carros h2 {
-    margin-left: 105px;
-    margin-top: 150px;
-    width: 350px;
-    text-align: left;
+    border-radius: 20px;
 }
 
 .botao {
+    display: block;
+    width: 100%;
     border: none;
-    background: none;
-    padding: 0;
+    background: transparent;
     cursor: pointer;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
 }
 
 .botao:hover {
-    transform: scale(1.08);
+    transform: scale(1.02);
 }
 
-.sobre p {
-    max-width: 800px;
-    font-size: 18px;
-    line-height: 1.8;
-    text-align: justify;
-    margin: 20px auto;
-    color: white;
+.descricao {
+    flex: 1 1 250px;
+    max-width: 400px;
+    padding: 20px;
+    text-align: left;
 }
 
-.sobre h2 {
-    text-align: center;
-    color: white;
+.descricao h2 {
+    font-size: clamp(20px, 3vw, 27px);
+    line-height: 1.5;
 }
 
-.sobre h3 {
-    text-align: center;
-    color: white;
+.ofertas {
+    padding: 50px 4%;
 }
 
 .titulo2 {
     color: white;
     text-align: center;
-    font-size: 22px;
+    font-size: 28px;
+    margin-bottom: 10px;
 }
 
 .vendas {
     display: flex;
-    gap: 10px;
+    justify-content: center;
+    width: 100%;
+    margin-top: 30px;
 }
 
 .carsvenda {
-    background-color: rgb(48, 48, 49);
+    background-color: #303031;
     color: white;
-    width: 95%;
+    width: 100%;
+    max-width: 1100px;
     display: flex;
     align-items: center;
     gap: 25px;
-    padding: 20px;
+    padding: 25px;
+    border-radius: 20px;
 }
 
 .imagem {
-    width: 50%;
+    flex: 1;
+    min-width: 0;
 }
 
 .imagem img {
     width: 100%;
     height: 400px;
     object-fit: cover;
-    border-radius: 30px;
+    border-radius: 20px;
 }
 
 .informacoes {
-    width: 50%;
+    flex: 1;
+    min-width: 0;
+    line-height: 1.7;
+    overflow-wrap: break-word;
 }
 
+.informacoes h2,
+.informacoes h3 {
+    margin-bottom: 12px;
+}
+
+.informacoes ul,
+.informacoes ol {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+.texto {
+    text-align: left;
+    font-size: 16px;
+    padding: 0;
+}
 
 .cadastro {
     background-color: #202020;
     color: white;
-    width: 350px;
-    padding: 30px;
+    width: calc(100% - 32px);
+    max-width: 420px;
+    padding: 25px;
     margin: 50px auto;
     border-radius: 15px;
 }
 
 .cadastro h2 {
     text-align: center;
+    margin-bottom: 10px;
 }
 
 .cadastro p {
     text-align: center;
-    color: gray;
+    color: #cccccc;
+    font-size: 15px;
+    margin-bottom: 20px;
 }
 
 .cadastro form {
@@ -141,10 +189,22 @@ p {
     gap: 12px;
 }
 
-.cadastro input {
-    padding: 10px;
+.cadastro input,
+.cadastro textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
     border-radius: 6px;
     border: none;
+    font-size: 16px;
+    background: white;
+    color: #111111;
+}
+
+.cadastro input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
 }
 
 .termos {
@@ -154,22 +214,118 @@ p {
 }
 
 .cadastro button {
-    padding: 12px;
-    background-color: blue;
+    padding: 13px;
+    background-color: #174bdb;
     color: white;
     border: none;
     border-radius: 6px;
     cursor: pointer;
+    font-size: 16px;
+    min-height: 45px;
+}
+
+.cadastro button:active {
+    background-color: #1035a0;
 }
 
 .cadastro textarea {
-    padding: 10px;
-    border-radius: 6px;
-    border: none;
     resize: vertical;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
 }
 
+@media (max-width: 600px) {
+    #titulo {
+        font-size: 32px;
+        padding: 20px 10px;
+    }
 
+    p {
+        font-size: 16px;
+    }
+
+    .categoria {
+        flex-direction: column;
+        padding: 20px 15px;
+        gap: 30px;
+    }
+
+    .carros {
+        width: 100%;
+        max-width: 100%;
+        flex: none;
+    }
+
+    .carros img {
+        height: 250px;
+    }
+
+    .descricao {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .descricao h2 {
+        font-size: 20px;
+    }
+
+    .ofertas {
+        padding: 35px 15px;
+    }
+
+    .carsvenda {
+        flex-direction: column;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .imagem {
+        width: 100%;
+        flex: none;
+    }
+
+    .imagem img {
+        height: 250px;
+    }
+
+    .informacoes {
+        width: 100%;
+        flex: none;
+    }
+
+    .informacoes h2 {
+        font-size: 22px;
+    }
+
+    .informacoes ul,
+    .informacoes ol {
+        padding-left: 22px;
+    }
+
+    .cadastro {
+        width: calc(100% - 30px);
+        padding: 20px;
+        margin: 35px auto;
+    }
+}
+
+@media (max-width: 350px) {
+    .carros img {
+        height: 200px;
+    }
+
+    .titulo2 {
+        font-size: 23px;
+    }
+
+    .cadastro {
+        padding: 15px;
+    }
+
+    .informacoes h2 {
+        font-size: 19px;
+    }
+}
 
 
