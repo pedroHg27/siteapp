@@ -1,0 +1,175 @@
+body {background: linear-gradient(200deg, black, grey);}
+
+nav a {
+    color: white;
+    margin: 0 13px;
+    text-decoration: none;
+}
+#titulo {
+    padding: 20px;
+    margin: 0;
+    color: rgb(255, 255, 255);
+    font-size: 45px;
+}
+
+p {
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+
+
+.texto {
+    text-align: left;
+}
+
+.categoria {
+    display: flex;
+    gap: 15px;
+}
+
+.carros { 
+    width: 25%;
+    color: white;
+}
+
+.carros img {
+    width: 95%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.carros h3 {text-align: center;}
+
+.carros h2 {
+    margin-left: 105px;
+    margin-top: 150px;
+    width: 350px;
+    text-align: left;
+}
+
+.botao {
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.botao:hover {
+    transform: scale(1.08);
+}
+
+.sobre p {
+    max-width: 800px;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 20px auto;
+    color: white;
+}
+
+.sobre h2 {
+    text-align: center;
+    color: white;
+}
+
+.sobre h3 {
+    text-align: center;
+    color: white;
+}
+
+.titulo2 {
+    color: white;
+    text-align: center;
+    font-size: 22px;
+}
+
+.vendas {
+    display: flex;
+    gap: 10px;
+}
+
+.carsvenda {
+    background-color: rgb(48, 48, 49);
+    color: white;
+    width: 95%;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.imagem {
+    width: 50%;
+}
+
+.imagem img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.informacoes {
+    width: 50%;
+}
+
+
+.cadastro {
+    background-color: #202020;
+    color: white;
+    width: 350px;
+    padding: 30px;
+    margin: 50px auto;
+    border-radius: 15px;
+}
+
+.cadastro h2 {
+    text-align: center;
+}
+
+.cadastro p {
+    text-align: center;
+    color: gray;
+}
+
+.cadastro form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cadastro input {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+.termos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cadastro button {
+    padding: 12px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cadastro textarea {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    resize: vertical;
+    font-family: Arial;
+}
+
+
+
+
