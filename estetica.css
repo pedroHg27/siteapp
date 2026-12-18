@@ -80,7 +80,7 @@ p {
 }
 
 .botao:hover {
-    transform: scale(1.02);
+    transform: scale(2.0);
 }
 
 .descricao {
